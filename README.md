@@ -18,7 +18,7 @@ The script never changes your original photos.
 
 ```
 dust-cleaner/
-├── dust_clean.py     # the script
+├── dustremoval.py     # the script
 ├── photos/           # put your original photos here
 ├── cleaned/          # cleaned copies (created automatically)
 └── masks/            # white marks = what was removed (created automatically)
@@ -67,7 +67,7 @@ python3 -m pip install opencv-python numpy
 1. Copy your photos into the `photos` folder.
 2. Run:
    ```
-   python dust_clean.py
+   python dustremoval.py
    ```
 3. Your cleaned photos appear in `cleaned`. Check the `masks` folder to see what was detected.
 
@@ -77,7 +77,7 @@ python3 -m pip install opencv-python numpy
 
 ## Settings
 
-Change these at the top of `dust_clean.py`:
+Change these at the top of `dustremoval.py`:
 
 | Setting | Default | What it does |
 |---|---|---|
