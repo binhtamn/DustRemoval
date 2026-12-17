@@ -12,6 +12,12 @@ For each photo, the script:
 
 The script never changes your original photos.
 
+
+## Example
+
+![Before and after dust removal](Before%20and%20after.png)
+
+
 ---
 
 ## Folder layout
